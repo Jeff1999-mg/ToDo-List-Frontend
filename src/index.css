@@ -1,18 +1,18 @@
 @import "tailwindcss"; 
   
 @theme { 
-  --color-background: #f3ece0;       /* fundo da página (creme) */ 
-  --color-surface: #faf6ef;          /* fundo de cartões e painéis */ 
-  --color-surface-raised: #fdfbf7;   /* fundo de modais (uma camada acima) */ 
-  --color-on-surface: #4a3b31;       /* texto principal (marrom escuro) */ 
-  --color-on-surface-muted: #8a7a6b; /* texto secundário, mais apagado */ 
-  --color-outline: #dcd0bf;          /* bordas e linhas divisórias */ 
-  --color-primary: #ef8c6f;          /* coral: ação principal */ 
-  --color-primary-pressed: #d9755a;  /* coral mais escuro: hover e links */ 
-  --color-secondary: #8fb894;        /* sálvia */ 
-  --color-accent: #f3c267;           /* âmbar */ 
-  --color-success: #8fb894;          /* sucesso (mesmo tom da sálvia) */ 
-  --color-danger: #e2777a;           /* erro e ações destrutivas */ 
+  --color-background: #EAF0E8;        /* fundo da página (verde névoa) */
+  --color-surface: #F4F6F1;           /* fundo de cartões e painéis */
+  --color-surface-raised: #FFFFFF;    /* fundo de modais (branco suave) */
+  --color-on-surface: #263D32;        /* texto principal (verde profundo) */
+  --color-on-surface-muted: #829187;  /* texto secundário (verde acinzentado) */
+  --color-outline: #D3DED2;           /* bordas e linhas divisórias (verde claro) */
+  --color-primary: #43865F;           /* verde natural: ação principal */
+  --color-primary-pressed: #326B4A;   /* verde floresta: hover e links */
+  --color-secondary: #A3BFA5;         /* verde sage: ações secundárias */
+  --color-accent: #D5DB91;            /* verde oliva suave: destaques */
+  --color-success: #6FA77C;           /* verde sucesso */
+  --color-danger: #D97777;            /* vermelho suave: erros e ações destrutivas */
   --font-sans: system-ui, -apple-system, 'Segoe UI', ui-sans-serif, sans-serif; 
   --font-display: system-ui, ui-rounded, -apple-system, 'Segoe UI', ui-sans-serif, sans-serif; 
   --text-md: 1.125rem;  /* 18px — o Tailwind não tem "md", criamos */ 
