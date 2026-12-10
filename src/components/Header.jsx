@@ -3,15 +3,14 @@ import { Link, useLocation } from 'react-router-dom'
 
 function Header() {
     const { pathname } = useLocation()
+
     return (
         <header className="flex items-center justify-between gap-4 px-6 py-4 bg-surface border-b border-outline shadow-md sticky top-0 z-50">
             <nav>
-                <Link to="/">
-                    Início
-                </Link>
                 <Link to="/sobre">
                     Sobre
                 </Link>
+
                 {pathname !== '/login' ? (
                     <Link
                         to="/login"
