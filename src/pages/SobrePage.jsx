@@ -67,7 +67,7 @@ text-primary mb-2"
                 </div>
                 <div className="text-center p-6 bg-surface border border-outline rounded-md flex flex-col gap-2">
                     <p className="text-on-surface-muted">
-                        Desenvolvido por <strong className="text-primary">Jeremias O Nunes</strong>
+                        Desenvolvido por <strong className="text-primary">Senac </strong>
                     </p>
                     <p className="text-on-surface-muted">Como parte de um projeto de estudo em React</p>
                 </div>

@@ -1,7 +1,7 @@
 
 import { PublicLayout } from '../components/PublicLayout'
 import { CadastroPage } from '../pages/CadastroPage'
-import { LandingPage } from '../pages/LandingPage'
+import LandingPage from '../pages/LandingPage'
 import { LoginPage } from '../pages/LoginPage'
 import { NotFoundPage } from '../pages/NotFoundPage'
 import { SobrePage } from '../pages/SobrePage'
