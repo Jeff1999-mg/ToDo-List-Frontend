@@ -15,7 +15,6 @@ function TasksPage() {
                 <EmptyState
                     icon={AlertTriangle}
                     title="Algo deu errado"
-                    description="Não foi possível carregar as tarefas."
                     actionLabel="Tentar novamente"
                     onAction={recarregar}
                 />
