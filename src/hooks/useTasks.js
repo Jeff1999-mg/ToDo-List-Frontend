@@ -18,8 +18,9 @@ function ordenar(tasks, ordenarPor) {
   }
   return copia.sort((a, b) => new Date(b.criadoEm) - new Date(a.criadoEm))
 }
-+function useTasks(filtros = {}) {
+function useTasks(filtros = {}) {
   const { usuario } = useAuth()
+  const { busca = '', status = 'todas', prioridade = 'todas', ordenarPor = 'recente' } = filtros
   const [tasks, setTasks] = useState([])
   const [carregando, setCarregando] = useState(true)
   const [erro, setErro] = useState(null)
@@ -32,7 +33,14 @@ function ordenar(tasks, ordenarPor) {
       .listarPorUsuario(usuario.id)
       .then((lista) => {
         if (cancelado) return
-        setTasks(lista)
+        const termo = busca.trim().toLowerCase()
+        const filtradas = lista.filter((task) => {
+          const bateBusca = termo.length < 3 || task.titulo.toLowerCase().includes(termo)
+          const bateStatus = status === 'todas' || task.status === status
+          const batePrioridade = prioridade === 'todas' || task.prioridade === prioridade
+          return bateBusca && bateStatus && batePrioridade
+        })
+        setTasks(ordenar(filtradas, ordenarPor))
       })
       .catch((e) => {
         if (!cancelado) setErro(e)
@@ -43,7 +51,7 @@ function ordenar(tasks, ordenarPor) {
     return () => {
       cancelado = true
     }
-  }, [usuario.id, tentativa])
+  }, [usuario.id, busca, status, prioridade, ordenarPor, tentativa])
   function recarregar() {
     setTentativa((atual) => atual + 1)
   }
