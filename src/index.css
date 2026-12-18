@@ -1,18 +1,21 @@
 @import "tailwindcss"; 
   
-@theme { 
-  --color-background: #EAF0E8;        /* fundo da página (verde névoa) */
-  --color-surface: #F4F6F1;           /* fundo de cartões e painéis */
-  --color-surface-raised: #FFFFFF;    /* fundo de modais (branco suave) */
-  --color-on-surface: #263D32;        /* texto principal (verde profundo) */
-  --color-on-surface-muted: #829187;  /* texto secundário (verde acinzentado) */
-  --color-outline: #D3DED2;           /* bordas e linhas divisórias (verde claro) */
-  --color-primary: #43865F;           /* verde natural: ação principal */
-  --color-primary-pressed: #326B4A;   /* verde floresta: hover e links */
-  --color-secondary: #A3BFA5;         /* verde sage: ações secundárias */
-  --color-accent: #D5DB91;            /* verde oliva suave: destaques */
-  --color-success: #6FA77C;           /* verde sucesso */
-  --color-danger: #D97777;            /* vermelho suave: erros e ações destrutivas */
+
+
+@theme {
+  --color-background: #EAF0E8;        /* Fundo principal da página */
+  --color-surface: #F4F6F1;           /* Fundo de cartões e painéis */
+  --color-surface-raised: #FFFFFF;    /* Fundo de modais e elementos elevados */
+  --color-on-surface: #1C3026;        /* Texto principal: títulos e conteúdos */
+  --color-on-surface-muted: #455B4B;  /* Texto secundário: descrições e informações auxiliares */
+  --color-placeholder: #586B5D;       /* Texto de placeholder em campos e formulários */
+  --color-outline: #D3DED2;           /* Bordas e divisórias */
+  --color-primary: #A3BFA5;           /* Verde sage: fundo dos botões */
+  --color-primary-pressed: #326B49;   /* Verde floresta: hover e estados pressionados */
+  --color-secondary: #A3BFA5;         /* Verde sage: fundos e elementos secundários */
+  --color-accent: #D5DB91;            /* Verde oliva: destaques e detalhes */
+  --color-success: #326B40;           /* Verde escuro: confirmações e sucesso */
+  --color-danger: #A83232;            /* Vermelho escuro: erros e ações destrutivas */
   --font-sans: system-ui, -apple-system, 'Segoe UI', ui-sans-serif, sans-serif; 
   --font-display: system-ui, ui-rounded, -apple-system, 'Segoe UI', ui-sans-serif, sans-serif; 
   --text-md: 1.125rem;  /* 18px — o Tailwind não tem "md", criamos */ 
