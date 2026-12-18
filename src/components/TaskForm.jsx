@@ -1,14 +1,12 @@
 
 import { useId, useState } from 'react'
 
-import { useAuth } from '../context/AuthContext'
 import { taskService } from '../services/taskService'
 import { Button } from './Button'
 import { Input } from './Input'
 import { Select } from './Select'
 
 function TaskForm({ tarefaEmEdicao, aoSalvar, aoCancelar }) {
-    const { usuario } = useAuth()
     const editando = !!tarefaEmEdicao
 
     const [titulo, setTitulo] = useState(tarefaEmEdicao?.titulo ?? '')
@@ -42,11 +40,7 @@ function TaskForm({ tarefaEmEdicao, aoSalvar, aoCancelar }) {
             if (editando) {
                 await taskService.atualizar(tarefaEmEdicao.id, dados)
             } else {
-                await taskService.criar({
-                    ...dados,
-                    usuarioId: usuario.id
-                })
-
+                await taskService.criar(dados)
                 setTitulo('')
                 setPrioridade('media')
                 setPrazo('')
